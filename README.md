@@ -103,3 +103,8 @@ flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8080
 - [스캐줄리 Codex 디자인 스킬셋](docs/scheduli-design-skillset.md)
 - [Flutter 앱 개발 계획](docs/flutter-app-plan.md)
 - [사업 및 검증 요약](docs/business-validation.md)
+
+## 법무 문서
+
+- [서비스 이용약관](docs/legal/terms.md)
+- [개인정보처리방침](docs/legal/privacy-policy.md)
