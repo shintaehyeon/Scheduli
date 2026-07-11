@@ -83,8 +83,10 @@ flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8080
 
 기본 스케줄링은 무료로 제공하고, 약속이 확정된 이후의 소비 흐름에서 수익을 만듭니다.
 
-- 초기: 맞춤형 광고 및 제휴
+- 초기: 어필리에이트 제휴 링크 및 Google 배너 광고
 - 확장: 음식점, 카페, 스터디룸, 액티비티 예약 연결
+- 앱 광고: Google AdMob 하단 배너
+- 웹 광고: Google AdSense 배너
 - 수익: 예약 제휴 수수료, 지역 상권 제휴, 약속 카테고리 기반 추천 광고
 
 ## 차별점
@@ -103,6 +105,7 @@ flutter run -d web-server --web-hostname 127.0.0.1 --web-port 8080
 - [스캐줄리 Codex 디자인 스킬셋](docs/scheduli-design-skillset.md)
 - [Flutter 앱 개발 계획](docs/flutter-app-plan.md)
 - [사업 및 검증 요약](docs/business-validation.md)
+- [초기 수익화 계획](docs/monetization-plan.md)
 
 ## 법무 문서
 
