@@ -80,4 +80,5 @@
 
 - [IR 피칭 슬라이드별 대본](docs/ir-pitch-script.md)
 - [Codex 디자인 작업 지시서](docs/codex-design-brief.md)
+- [스캐줄리 Codex 디자인 스킬셋](docs/scheduli-design-skillset.md)
 - [사업 및 검증 요약](docs/business-validation.md)
