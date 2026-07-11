@@ -38,6 +38,15 @@
 3. 모두가 비어있는 시간을 자동으로 계산합니다.
 4. 모두 가능한 시간이 부족하면 한 명만 조율하면 가능한 플랜 B를 추천합니다.
 
+## 기술 방향
+
+스캐줄리는 Flutter-first 앱으로 개발합니다.
+
+- iOS/Android 앱을 우선 고려합니다.
+- 같은 코드베이스로 Flutter Web 배포까지 가능하게 설계합니다.
+- UI 컴포넌트, 컬러 토큰, 화면 구조는 모바일 앱 기준으로 만들고 웹에서는 반응형 레이아웃으로 확장합니다.
+- 캘린더 연동, 인증, 알림처럼 플랫폼별 차이가 큰 기능은 추상화 계층을 두고 구현합니다.
+
 ## MVP
 
 초기 MVP는 복잡한 기능을 제외하고 핵심 기능에 집중합니다.
@@ -81,4 +90,5 @@
 - [IR 피칭 슬라이드별 대본](docs/ir-pitch-script.md)
 - [Codex 디자인 작업 지시서](docs/codex-design-brief.md)
 - [스캐줄리 Codex 디자인 스킬셋](docs/scheduli-design-skillset.md)
+- [Flutter 앱 개발 계획](docs/flutter-app-plan.md)
 - [사업 및 검증 요약](docs/business-validation.md)
