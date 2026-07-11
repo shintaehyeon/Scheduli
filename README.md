@@ -79,5 +79,5 @@
 ## 발표 자료
 
 - [IR 피칭 슬라이드별 대본](docs/ir-pitch-script.md)
-- [Claude 디자인 프롬프트](docs/claude-design-prompt.md)
+- [Codex 디자인 작업 지시서](docs/codex-design-brief.md)
 - [사업 및 검증 요약](docs/business-validation.md)
